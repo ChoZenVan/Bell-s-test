@@ -1,4 +1,4 @@
-# Mathematical Derivation: Classical CHSH Violation via "the Detection Loophole"
+[# Mathematical Derivation: Classical CHSH Violation via "the Detection Loophole"
 
 This document outlines the mathematical derivation of the expected correlation for a classical local-hidden-variable model that exploits the detection loophole. This model yields a CHSH statistic of $S \approx 2.514$, violating the classical limit of $S \le 2$.
 
@@ -60,3 +60,4 @@ S = \left| \frac{4\sqrt{2}}{9} - \left(-\frac{4\sqrt{2}}{9}\right) + \frac{4\sqr
 $$
 
 $$ S \approx 2.5142 $$
+](url)
