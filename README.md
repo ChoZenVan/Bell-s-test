@@ -12,10 +12,10 @@ Let $\lambda$ be a uniformly distributed hidden variable in $[0, 2\pi)$. For det
 The simulation discards trials unless **exactly one** of Alice's detectors fires and **exactly one** of Bob's detectors fires.
 
 For Alice, the probability of a valid event $V_A$ given $\lambda$ is:
- $$ P(V_A|\lambda) = P(A_0)(1 - P(A_1)) + (1 - P(A_0))P(A_1) $$
+$$ P(V_A|\lambda) = P(A_0)(1 - P(A_1)) + (1 - P(A_0))P(A_1) $$
 
 Since $\cos^2 x + \sin^2 x = 1$, this simplifies to:
- $$ P(V_A|\lambda) = \cos^4(\lambda - a) + \sin^4(\lambda - a) = 1 - \frac{1}{2}\sin^2(2(\lambda - a)) $$
+$$ P(V_A|\lambda) = \cos^4(\lambda - a) + \sin^4(\lambda - a) = 1 - \frac{1}{2}\sin^2(2(\lambda - a)) $$
 
 Because Alice and Bob's detectors fire independently given $\lambda$, the total probability of keeping the event is:
 $$ P(\text{keep}|\lambda) = P(V_A|\lambda)P(V_B|\lambda) $$
