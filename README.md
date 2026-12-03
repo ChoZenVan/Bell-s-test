@@ -6,27 +6,27 @@ This document outlines the mathematical derivation of the expected correlation f
 
 Let \(\lambda\) be a uniformly distributed hidden variable in the interval \([0,2\pi)\).
 
-For detector angles \(a\) (Alice) and \(b\) (Bob), the probabilities of the detectors firing are directly proportional to the simulated light intensities (assuming zero threshold and zero noise):
+For detector angles \(a\) (Alice) and \(b\) (Bob), the probabilities of the detectors firing are directly proportional to the simulated light intensities (assuming zero threshold and zero noise).
 
-- Alice's detectors:
+**Alice's detectors:**
 
-  $$
-  P(A_0) = \cos^2(\lambda-a)
-  $$
+$$
+P(A_0) = \cos^2(\lambda-a)
+$$
 
-  $$
-  P(A_1) = \sin^2(\lambda-a)
-  $$
+$$
+P(A_1) = \sin^2(\lambda-a)
+$$
 
-- Bob's detectors:
+**Bob's detectors:**
 
-  $$
-  P(B_0) = \cos^2(\lambda-b)
-  $$
+$$
+P(B_0) = \cos^2(\lambda-b)
+$$
 
-  $$
-  P(B_1) = \sin^2(\lambda-b)
-  $$
+$$
+P(B_1) = \sin^2(\lambda-b)
+$$
 
 ## 2. The Post-Selection Logic
 
@@ -77,16 +77,16 @@ When an event is kept, a detector firing yields a value of \(+1\) (for \(A_0\) a
 The conditional expected product of their outputs for a specific \(\lambda\) is:
 
 $$
+\begin{aligned}
 E(a,b \mid \lambda)
 =
 \frac{
-\begin{aligned}
-&(\cos^4(\lambda-a)-\sin^4(\lambda-a)) \\
+&(\cos^4(\lambda-a)-\sin^4(\lambda-a))\\
 &\times(\cos^4(\lambda-b)-\sin^4(\lambda-b))
-\end{aligned}
 }{
 P(\text{keep} \mid \lambda)
 }
+\end{aligned}
 $$
 
 Using the identity:
@@ -104,18 +104,19 @@ $$
 To find the global correlation \(E(\Delta)\), where \(\Delta=|a-b|\), we integrate over the uniform distribution of \(\lambda\), weighting each conditional correlation by its probability of being kept:
 
 $$
-E(\Delta)=
+\begin{aligned}
+E(\Delta)
+=
 \frac{
 \displaystyle\int_0^{2\pi}
 \cos(2(\lambda-a))\cos(2(\lambda-b))\,d\lambda
 }{
 \displaystyle\int_0^{2\pi}
-\begin{aligned}
 &\left(1-\frac{1}{2}\sin^2(2(\lambda-a))\right)\\
 &\times\left(1-\frac{1}{2}\sin^2(2(\lambda-b))\right)
-\end{aligned}
 \,d\lambda
 }
+\end{aligned}
 $$
 
 Evaluating these integrals yields:
