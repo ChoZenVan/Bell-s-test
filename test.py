@@ -7,7 +7,7 @@ import numpy as np
 #   Hidden variable : each pair carries a shared polarisation angle lam, drawn
 #                     once per trial. Everything below is local: each side
 #                     sees only lam and its own analyser angle.
-#   Analyser        : a polarising beam splitter (PBS) really splits the beam.
+#   PBS             : a polarising beam splitter (PBS) really splits the beam.
 #                     By Malus's law a fraction cos²(lam - theta) of the
 #                     intensity goes to the "+" port and sin²(lam - theta)
 #                     to the "-" port.
